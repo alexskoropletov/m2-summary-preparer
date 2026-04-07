@@ -1,0 +1,9 @@
+*.pdf
+result/
+example/
+*.docx
+*.xlsx
+.env
+.venv/
+.plans/
+.cursor/
